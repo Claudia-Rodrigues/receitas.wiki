@@ -1,1 +1,2 @@
-lista das paginas
+- [[Home]]
+- [[Regras do projeto]]
